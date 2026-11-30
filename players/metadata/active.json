@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-03-08T23:04:37.237357+00:00",
-  "total_players": 524,
-  "with_headshot": 524,
+  "total_players": 526,
+  "with_headshot": 526,
   "players": [
     {
       "nba_id": 1630173,
@@ -9310,24 +9310,6 @@
       }
     },
     {
-      "nba_id": 1631115,
-      "full_name": "Orlando Robinson",
-      "first_name": "Orlando",
-      "last_name": "Robinson",
-      "slug": "orlando-robinson",
-      "team_id": 1610612741,
-      "team_abbrev": "CHI",
-      "active": true,
-      "seasons_from": "2022",
-      "seasons_to": "2025",
-      "headshot": {
-        "face": true,
-        "original": true,
-        "source": "nba_cdn",
-        "filename": "1631115-orlando-robinson.png"
-      }
-    },
-    {
       "nba_id": 1641780,
       "full_name": "Johni Broome",
       "first_name": "Johni",
@@ -9433,6 +9415,60 @@
         "original": true,
         "source": "nba_cdn",
         "filename": "1643572-rafael-castro.png"
+      }
+    },
+    {
+      "nba_id": 1629216,
+      "full_name": "Gabe Vincent",
+      "first_name": "Gabe",
+      "last_name": "Vincent",
+      "slug": "gabe-vincent",
+      "team_id": 1610612758,
+      "team_abbrev": "SAC",
+      "active": true,
+      "seasons_from": "2019",
+      "seasons_to": "2025",
+      "headshot": {
+        "face": true,
+        "original": true,
+        "source": "nba_cdn",
+        "filename": "1629216-gabe-vincent.png"
+      }
+    },
+    {
+      "nba_id": 1629645,
+      "full_name": "Kevin Porter Jr.",
+      "first_name": "Kevin",
+      "last_name": "Porter Jr.",
+      "slug": "kevin-porter-jr",
+      "team_id": 1610612753,
+      "team_abbrev": "ORL",
+      "active": true,
+      "seasons_from": "2019",
+      "seasons_to": "2025",
+      "headshot": {
+        "face": true,
+        "original": true,
+        "source": "nba_cdn",
+        "filename": "1629645-kevin-porter-jr.png"
+      }
+    },
+    {
+      "nba_id": 1643133,
+      "full_name": "Lawson Lovering",
+      "first_name": "Lawson",
+      "last_name": "Lovering",
+      "slug": "lawson-lovering",
+      "team_id": 1610612763,
+      "team_abbrev": "MEM",
+      "active": true,
+      "seasons_from": "2025",
+      "seasons_to": "2025",
+      "headshot": {
+        "face": true,
+        "original": true,
+        "source": "nba_cdn",
+        "filename": "1643133-lawson-lovering.png"
       }
     }
   ]
