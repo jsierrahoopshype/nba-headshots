@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-03-08T23:04:37.237357+00:00",
-  "total_players": 526,
-  "with_headshot": 526,
+  "total_players": 525,
+  "with_headshot": 525,
   "players": [
     {
       "nba_id": 1630173,
@@ -9094,24 +9094,6 @@
       }
     },
     {
-      "nba_id": 1628396,
-      "full_name": "Tony Bradley",
-      "first_name": "Tony",
-      "last_name": "Bradley",
-      "slug": "tony-bradley",
-      "team_id": 1610612762,
-      "team_abbrev": "UTA",
-      "active": true,
-      "seasons_from": "2017",
-      "seasons_to": "2025",
-      "headshot": {
-        "face": true,
-        "original": true,
-        "source": "nba_cdn",
-        "filename": "1628396-tony-bradley.png"
-      }
-    },
-    {
       "nba_id": 1628964,
       "full_name": "Mo Bamba",
       "first_name": "Mo",
@@ -9454,21 +9436,21 @@
       }
     },
     {
-      "nba_id": 1643133,
-      "full_name": "Lawson Lovering",
-      "first_name": "Lawson",
-      "last_name": "Lovering",
-      "slug": "lawson-lovering",
-      "team_id": 1610612763,
-      "team_abbrev": "MEM",
+      "nba_id": 1630560,
+      "full_name": "Cam Thomas",
+      "first_name": "Cam",
+      "last_name": "Thomas",
+      "slug": "cam-thomas",
+      "team_id": 1610612762,
+      "team_abbrev": "UTA",
       "active": true,
-      "seasons_from": "2025",
+      "seasons_from": "2021",
       "seasons_to": "2025",
       "headshot": {
         "face": true,
         "original": true,
         "source": "nba_cdn",
-        "filename": "1643133-lawson-lovering.png"
+        "filename": "1630560-cam-thomas.png"
       }
     }
   ]

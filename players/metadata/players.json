@@ -893,7 +893,7 @@
       "slug": "tony-bradley",
       "team_id": 1610612762,
       "team_abbrev": "UTA",
-      "active": true,
+      "active": false,
       "seasons_from": "2017",
       "seasons_to": "2025",
       "headshot": {
@@ -5483,7 +5483,7 @@
       "slug": "lawson-lovering",
       "team_id": 1610612763,
       "team_abbrev": "MEM",
-      "active": true,
+      "active": false,
       "seasons_from": "2025",
       "seasons_to": "2025",
       "headshot": {
@@ -8883,9 +8883,9 @@
       "first_name": "Cam",
       "last_name": "Thomas",
       "slug": "cam-thomas",
-      "team_id": 1610612749,
-      "team_abbrev": "MIL",
-      "active": false,
+      "team_id": 1610612762,
+      "team_abbrev": "UTA",
+      "active": true,
       "seasons_from": "2021",
       "seasons_to": "2025",
       "headshot": {
