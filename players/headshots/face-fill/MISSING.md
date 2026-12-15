@@ -4,7 +4,6 @@ Written by scripts/build_face_fill.py. They have no head-uniform-sharp or head-u
 
 - 1460-james-worthy: MANUAL_EXCLUDE in build_face_fill.py
 - 1630762-phillip-wheeler: placeholder silhouette
-- 1641759-dillon-mitchell: placeholder silhouette
 - 1641917-taylor-funk: placeholder silhouette
 - 1642283-jaxson-robinson: placeholder silhouette
 - 1642490-josh-oduro: placeholder silhouette

@@ -8325,6 +8325,15 @@
 "sha": "ad6db3f8c42c341970acf13f550593e690d634b1eec59c80e1f82216b46207ed",
 "src": "head-uniform-sharp"
 },
+"1641759-dillon-mitchell": {
+"box": [
+75.3,
+104.2,
+329.3
+],
+"sha": "fb2d364cc1a26f56595505e8d44a28b1752f4e97ae362249ab9ef502a5b1c97d",
+"src": "head-uniform-480"
+},
 "1641761-grant-nelson": {
 "box": [
 70.0,
