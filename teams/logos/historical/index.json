@@ -1,0 +1,251 @@
+{
+ "about": "Logos of NBA franchise names that are no longer used, for the Studio's Top 10 and other graphics. Seasons are the seasons the team played under that name (NBA/BAA). New files come only from Wikimedia Commons files tagged public domain, or the NBA's own files; nothing is redrawn. Teams in 'missing' have no such file yet.",
+ "updated": "2026-12-15",
+ "logos": [
+  {
+   "file": "washington-bullets.svg",
+   "team": "Washington Bullets",
+   "seasons": "1974-75 to 1996-97",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "seattle-supersonics.svg",
+   "team": "Seattle SuperSonics",
+   "seasons": "1967-68 to 2007-08",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "vancouver-grizzlies.svg",
+   "team": "Vancouver Grizzlies",
+   "seasons": "1995-96 to 2000-01",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "san-diego-clippers.svg",
+   "team": "San Diego Clippers",
+   "seasons": "1978-79 to 1983-84",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "new-orleans-hornets.svg",
+   "team": "New Orleans Hornets",
+   "seasons": "2002-03 to 2012-13 (with 2005-06 and 2006-07 as New Orleans/Oklahoma City)",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "new-jersey-nets.svg",
+   "team": "New Jersey Nets",
+   "seasons": "1977-78 to 2011-12",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "charlotte-bobcats.svg",
+   "team": "Charlotte Bobcats",
+   "seasons": "2004-05 to 2013-14",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "charlotte-hornets-original.svg",
+   "team": "Charlotte Hornets (original)",
+   "seasons": "1988-89 to 2001-02",
+   "source": "existing file, added before this index (source not recorded at the time)"
+  },
+  {
+   "file": "rochester-royals.png",
+   "team": "Rochester Royals",
+   "seasons": "1948-49 to 1956-57",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rochester_Royals_logo.svg",
+   "licence": "PD-textlogo (public domain)",
+   "added": "2026-12-15",
+   "note": "PNG at 1000 px wide, rendered by Commons from the SVG original (the original file could not be downloaded at the time; same drawing, not redrawn)."
+  },
+  {
+   "file": "buffalo-braves.svg",
+   "team": "Buffalo Braves",
+   "seasons": "1970-71 to 1977-78",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Buffalo_Braves_(black_and_orange_varient)_logo.svg",
+   "licence": "PD-textlogo (public domain)",
+   "added": "2026-12-15",
+   "note": "The NBA's own file (stats.nba.com season logo 1977-78, BUF_logo.svg), as uploaded to Commons; the Commons page dates this version 1972-78. The 1970-71 logo has no free file."
+  },
+  {
+   "file": "new-orleans-jazz.png",
+   "team": "New Orleans Jazz",
+   "seasons": "1974-75 to 1978-79",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:New_Orleans_Jazz_Logo,_1975-1979.png",
+   "licence": "PD-textlogo (public domain)",
+   "added": "2026-12-15",
+   "note": "PNG at 1280 px wide, scaled by Commons from the 3840 px original. Commons has no SVG of this logo."
+  },
+  {
+   "file": "indianapolis-olympians.png",
+   "team": "Indianapolis Olympians",
+   "seasons": "1949-50 to 1952-53",
+   "source": "Wikimedia Commons",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Indianapolis_Olympians_logo.svg",
+   "licence": "PD-textlogo (public domain)",
+   "added": "2026-12-15",
+   "note": "The NBA's own file (stats.nba.com season logo 1952-53, INO_logo.svg), as uploaded to Commons; here as a 1000 px PNG rendered by Commons from that SVG (the original could not be downloaded at the time; not redrawn)."
+  }
+ ],
+ "missing": [
+  {
+   "team": "Philadelphia Warriors",
+   "seasons": "1946-47 to 1961-62",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "San Francisco Warriors",
+   "seasons": "1962-63 to 1970-71",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Minneapolis Lakers",
+   "seasons": "1948-49 to 1959-60",
+   "why": "Commons has File:Minneapolis Lakers Logo.gif tagged CC0, but the uploader is not the rights holder and cites a logo site as the source, so the public-domain claim is not reliable; not added"
+  },
+  {
+   "team": "Cincinnati Royals",
+   "seasons": "1957-58 to 1971-72",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Kansas City-Omaha Kings",
+   "seasons": "1972-73 to 1974-75",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Kansas City Kings",
+   "seasons": "1975-76 to 1984-85",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "San Diego Rockets",
+   "seasons": "1967-68 to 1970-71",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Tri-Cities Blackhawks",
+   "seasons": "1949-50 to 1950-51",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Milwaukee Hawks",
+   "seasons": "1951-52 to 1954-55",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "St. Louis Hawks",
+   "seasons": "1955-56 to 1967-68",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Syracuse Nationals",
+   "seasons": "1949-50 to 1962-63",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Fort Wayne Pistons",
+   "seasons": "1948-49 to 1956-57",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Chicago Packers",
+   "seasons": "1961-62",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Chicago Zephyrs",
+   "seasons": "1962-63",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Baltimore Bullets (today's Wizards)",
+   "seasons": "1963-64 to 1972-73",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "Capital Bullets",
+   "seasons": "1973-74",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence"
+  },
+  {
+   "team": "New York Nets",
+   "seasons": "1976-77",
+   "why": "no logo file on Wikimedia Commons under a public-domain licence (the Nets wordmarks on Commons are from 1997 and 2012)"
+  },
+  {
+   "team": "New Orleans/Oklahoma City Hornets",
+   "seasons": "2005-06 to 2006-07",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Baltimore Bullets (1947-55, defunct)",
+   "seasons": "1947-48 to 1954-55",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Washington Capitols",
+   "seasons": "1946-47 to 1950-51",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Chicago Stags",
+   "seasons": "1946-47 to 1949-50",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Providence Steamrollers",
+   "seasons": "1946-47 to 1948-49",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "St. Louis Bombers",
+   "seasons": "1946-47 to 1949-50",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Indianapolis Jets",
+   "seasons": "1948-49",
+   "why": "no logo file found anywhere"
+  },
+  {
+   "team": "Toronto Huskies",
+   "seasons": "1946-47",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Cleveland Rebels",
+   "seasons": "1946-47",
+   "why": "the Commons file is CC BY-SA and is the uploader's own reconstruction, not the team's logo"
+  },
+  {
+   "team": "Pittsburgh Ironmen",
+   "seasons": "1946-47",
+   "why": "no logo file found anywhere"
+  },
+  {
+   "team": "Sheboygan Red Skins",
+   "seasons": "1949-50",
+   "why": "no logo file found anywhere"
+  },
+  {
+   "team": "Detroit Falcons",
+   "seasons": "1946-47",
+   "why": "no logo file (the public-domain Detroit Falcons logo on Commons is the 1930-32 hockey team's)"
+  },
+  {
+   "team": "Denver Nuggets (1949-50, defunct)",
+   "seasons": "1949-50",
+   "why": "only a non-free (fair-use) file on English Wikipedia, which may not be reused"
+  },
+  {
+   "team": "Anderson Packers",
+   "seasons": "1949-50",
+   "why": "Commons has File:Anderson Packers logo.PNG (PD-US-no notice), but it is a caricature of a Native American chief; held back for a decision, not added"
+  }
+ ]
+}
