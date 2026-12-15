@@ -7568,9 +7568,16 @@
 "tilt":1.09
 },
 "1641759-dillon-mitchell":{
-"reason":"placeholder silhouette",
-"sha":"342862cba3a1b63a8fd4765255e387df347a7090ec2fe8c6ad1b0ef9d7897cb6",
-"status":"excluded"
+"chin":404.31,
+"crown":14.4,
+"crown0":1.98,
+"eye_y":0.4914,
+"lifted":true,
+"scale":2.0561,
+"sha":"fb2d364cc1a26f56595505e8d44a28b1752f4e97ae362249ab9ef502a5b1c97d",
+"status":"ok",
+"tilt":-0.21,
+"top0":1.76
 },
 "1641761-grant-nelson":{
 "chin":400.61,

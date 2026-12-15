@@ -2171,7 +2171,7 @@
       "slug": "reece-beekman",
       "team_id": 1610612764,
       "team_abbrev": "WAS",
-      "active": true,
+      "active": false,
       "seasons_from": null,
       "seasons_to": null,
       "headshot": {
@@ -22905,9 +22905,9 @@
       "first_name": "Drew",
       "last_name": "Peterson",
       "slug": "drew-peterson",
-      "team_id": 0,
-      "team_abbrev": null,
-      "active": false,
+      "team_id": 1610612741,
+      "team_abbrev": "CHI",
+      "active": true,
       "seasons_from": "2023",
       "seasons_to": "2025",
       "headshot": {
@@ -23159,7 +23159,7 @@
       "slug": "mason-plumlee",
       "team_id": 1610612758,
       "team_abbrev": "SAC",
-      "active": true,
+      "active": false,
       "seasons_from": "2013",
       "seasons_to": "2025",
       "headshot": {
@@ -34191,9 +34191,9 @@
       "first_name": "John",
       "last_name": "Ukomadu",
       "slug": "john-ukomadu",
-      "team_id": 1610612765,
-      "team_abbrev": "DET",
-      "active": false,
+      "team_id": 1610612764,
+      "team_abbrev": "WAS",
+      "active": true,
       "seasons_from": "2026",
       "seasons_to": "2026",
       "headshot": {
