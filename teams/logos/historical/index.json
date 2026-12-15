@@ -1,5 +1,5 @@
 {
- "about": "Logos of NBA franchise names that are no longer used, for the Studio's Top 10 and other graphics. Seasons are the seasons the team played under that name (NBA/BAA). Files are the originals as served, nothing redrawn: Wikimedia Commons public-domain files and, by Jorge's decision of Dec 15 2026, English Wikipedia's non-free logo files (source 'wikipedia-nonfree': delete those entries and their files to pull them out). Teams in 'missing' have no logo file in either place (or were excluded).",
+ "about": "Logos of NBA franchise names that are no longer used, for the Studio's Top 10 and other graphics. Seasons are the seasons the team played under that name (NBA/BAA). Files are the originals as served, nothing redrawn: Wikimedia Commons public-domain files and, by Jorge's decision of Dec 15 2026, English Wikipedia's non-free logo files (source 'wikipedia-nonfree') and logos from the NBA's own team files such as media guides (source 'nba-official'); delete an entry and its file to pull it out. Teams in 'missing' have no logo file in any of those places (or were excluded).",
  "updated": "2026-12-15",
  "logos": [
   {
@@ -197,83 +197,119 @@
    "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
    "added": "2026-12-15",
    "note": "Opaque white background."
+  },
+  {
+   "file": "philadelphia-warriors.png",
+   "team": "Philadelphia Warriors",
+   "seasons": "1946-47 to 1961-62",
+   "source": "nba-official",
+   "source_url": "https://www.nba.com/warriors/mediaguide",
+   "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612744/2023/12/2324-gsw-media-guide.pdf",
+   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "added": "2026-12-15",
+   "note": "Image embedded on PDF page 217 (printed 216, 'The Philly Years') of the Warriors' 2023-24 media guide, extracted as is (245x73). Black on opaque white."
+  },
+  {
+   "file": "san-francisco-warriors.png",
+   "team": "San Francisco Warriors",
+   "seasons": "1962-63 to 1970-71",
+   "source": "nba-official",
+   "source_url": "https://www.nba.com/warriors/mediaguide",
+   "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612744/2023/12/2324-gsw-media-guide.pdf",
+   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "added": "2026-12-15",
+   "note": "Cropped, pixels untouched, from the grey logo-history strip embedded on PDF page 205 (printed 204) of the Warriors' 2023-24 media guide. Only 95x96 and greyscale: the best NBA copy found."
+  },
+  {
+   "file": "syracuse-nationals.png",
+   "team": "Syracuse Nationals",
+   "seasons": "1949-50 to 1962-63",
+   "source": "nba-official",
+   "source_url": "https://www.nba.com/sixers/media-guide",
+   "original_url": "https://sixer.s3.us-east-1.amazonaws.com/2025-26-Philadelphia-76ers-Media-Guide.pdf",
+   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "added": "2026-12-15",
+   "note": "Image embedded on PDF page 192 (printed 191) of the 76ers' 2025-26 media guide, extracted as is (329x350). The guide is linked from nba.com/sixers/media-guide and hosted on the team's own storage, not cdn.nba.com. Opaque white background."
+  },
+  {
+   "file": "kansas-city-omaha-kings.png",
+   "team": "Kansas City-Omaha Kings",
+   "seasons": "1972-73 to 1974-75",
+   "source": "nba-official",
+   "source_url": "https://www.nba.com/kings/mediaguide",
+   "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612758/2026/12/2026-27-Sacramento-Kings-Media-Guide.pdf",
+   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "added": "2026-12-15",
+   "note": "The guide's own vector logo on page 134 ('The evolution of the Kings' primary logo'), rendered to PNG at 1200 dpi on the page's own white background and cropped, then given a plain white margin (the page's colour) so it still reads on Classic's dark rows; nothing redrawn."
+  },
+  {
+   "file": "kansas-city-kings.png",
+   "team": "Kansas City Kings",
+   "seasons": "1975-76 to 1984-85",
+   "source": "nba-official",
+   "source_url": "https://www.nba.com/kings/mediaguide",
+   "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612758/2026/12/2026-27-Sacramento-Kings-Media-Guide.pdf",
+   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "added": "2026-12-15",
+   "note": "Same page and method as kansas-city-omaha-kings.png, white margin included."
+  },
+  {
+   "file": "baltimore-bullets-1963.jpg",
+   "team": "Baltimore Bullets (1963-73, today's Wizards)",
+   "seasons": "1963-64 to 1972-73",
+   "source": "nba-official",
+   "source_url": "https://www.nba.com/wizards/franchise-history",
+   "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612764/2024/09/Baltimore-Bullets.png",
+   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "added": "2026-12-15",
+   "note": "Original file as served (a JPEG despite its .png name on the CDN). Opaque white background."
   }
  ],
  "missing": [
   {
-   "team": "Philadelphia Warriors",
-   "seasons": "1946-47 to 1961-62",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
-  },
-  {
-   "team": "San Francisco Warriors",
-   "seasons": "1962-63 to 1970-71",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
-  },
-  {
-   "team": "Kansas City-Omaha Kings",
-   "seasons": "1972-73 to 1974-75",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
-  },
-  {
-   "team": "Kansas City Kings",
-   "seasons": "1975-76 to 1984-85",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
-  },
-  {
    "team": "San Diego Rockets",
    "seasons": "1967-68 to 1970-71",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): not in the Rockets' current media guide"
   },
   {
    "team": "Tri-Cities Blackhawks",
    "seasons": "1949-50 to 1950-51",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): no Hawks media guide or history page on nba.com"
   },
   {
    "team": "Milwaukee Hawks",
    "seasons": "1951-52 to 1954-55",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): no Hawks media guide or history page on nba.com"
   },
   {
    "team": "St. Louis Hawks",
    "seasons": "1955-56 to 1967-68",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
-  },
-  {
-   "team": "Syracuse Nationals",
-   "seasons": "1949-50 to 1962-63",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): no Hawks media guide or history page on nba.com"
   },
   {
    "team": "Fort Wayne Pistons",
    "seasons": "1948-49 to 1956-57",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): no Pistons media guide or history page on nba.com"
   },
   {
    "team": "Chicago Packers",
    "seasons": "1961-62",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): the Wizards' franchise-history page shows one, but it is a SportsLogos.net copy with their watermark, not an NBA file"
   },
   {
    "team": "Chicago Zephyrs",
    "seasons": "1962-63",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
-  },
-  {
-   "team": "Baltimore Bullets (today's Wizards)",
-   "seasons": "1963-64 to 1972-73",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons (Wikipedia's Baltimore Bullets logo is the 1947-55 team's, a different franchise)"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): the Wizards' franchise-history page has a Zephyrs graphic of unclear origin, not used"
   },
   {
    "team": "Capital Bullets",
    "seasons": "1973-74",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons; NBA-official search (Dec 15 2026): the Wizards' franchise-history page shows one, but it is a SportsLogos.net copy with their watermark, not an NBA file"
   },
   {
    "team": "New York Nets",
    "seasons": "1976-77",
-   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons (Wikipedia shows only the 1997-2012 and 2012-on Nets logos)"
+   "why": "no logo file on English Wikipedia (its fair-use rules keep logos to the current franchise's article) and none free on Commons (Wikipedia shows only the 1997-2012 and 2012-on Nets logos); NBA-official search (Dec 15 2026): no Nets media guide or history page on nba.com"
   },
   {
    "team": "Indianapolis Jets",
