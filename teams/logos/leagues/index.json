@@ -1,0 +1,12 @@
+{
+ "about": "The NBA league logo, 500x500 PNG: byte-for-byte the file NBA Content Stream showed from ESPN's logo CDN until Dec 17, 2026 (its fallback when a card names no player or team), kept here so visitors' browsers load it from hoopsmatic.com (/img/nba-headshots/teams/logos/leagues/nba.png). League marks are the property of the NBA (see README).",
+ "updated": "2026-12-17",
+ "logos": [
+  {
+   "file": "nba.png",
+   "league": "NBA",
+   "source": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+   "sha256": "04b2b9dd2a0bda5310227001f9b48af3bb30ad9919d891a39ac723283e1ffbda"
+  }
+ ]
+}
