@@ -7,7 +7,6 @@ Written by scripts/build_face_fill.py. They have no head-uniform-sharp or head-u
 - 1641917-taylor-funk: placeholder silhouette
 - 1642283-jaxson-robinson: placeholder silhouette
 - 1642490-josh-oduro: placeholder silhouette
-- 1642578-john-ukomadu: placeholder silhouette
 - 1642922-jalon-moore: placeholder silhouette
 - 1642937-kobe-johnson: placeholder silhouette
 - 1643019-gabe-madsen: placeholder silhouette

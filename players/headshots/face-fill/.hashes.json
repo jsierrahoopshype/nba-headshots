@@ -9558,6 +9558,15 @@
 "sha": "00ec4d4e2c3bb7458a59fce99ec92c39971da4abb2dd3e2c6b42927eb7cec095",
 "src": "head-uniform-sharp"
 },
+"1642578-john-ukomadu": {
+"box": [
+70.0,
+94.4,
+340.0
+],
+"sha": "056483a935f650c4e41d92e55e5ade9331554e4a11fe15286d1b06acbe03474a",
+"src": "head-uniform-480"
+},
 "1642615-tyreke-key": {
 "box": [
 70.0,
