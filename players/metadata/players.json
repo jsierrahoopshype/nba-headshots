@@ -5897,7 +5897,7 @@
       "slug": "kevin-mccullar-jr",
       "team_id": 1610612761,
       "team_abbrev": "TOR",
-      "active": true,
+      "active": false,
       "seasons_from": "2024",
       "seasons_to": "2025",
       "headshot": {
@@ -9729,9 +9729,9 @@
       "first_name": "Blake",
       "last_name": "Wesley",
       "slug": "blake-wesley",
-      "team_id": 1610612746,
-      "team_abbrev": "LAC",
-      "active": false,
+      "team_id": 1610612754,
+      "team_abbrev": "IND",
+      "active": true,
       "seasons_from": "2022",
       "seasons_to": "2025",
       "headshot": {
@@ -11405,7 +11405,7 @@
       "slug": "tyreke-key",
       "team_id": 1610612761,
       "team_abbrev": "TOR",
-      "active": false,
+      "active": true,
       "seasons_from": "2026",
       "seasons_to": "2026",
       "headshot": {

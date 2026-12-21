@@ -8709,9 +8709,12 @@
 "tilt":-0.96
 },
 "1642578-john-ukomadu":{
-"reason":"placeholder silhouette",
-"sha":"b133376c9c7e8c1a9a830f9eabe9ee00ae08bced9385d07719db54bb667994a5",
-"status":"excluded"
+"chin":136.73,
+"crown":19.05,
+"scale":0.7219,
+"sha":"056483a935f650c4e41d92e55e5ade9331554e4a11fe15286d1b06acbe03474a",
+"status":"ok",
+"tilt":-0.24
 },
 "1642615-tyreke-key":{
 "chin":131.35,
