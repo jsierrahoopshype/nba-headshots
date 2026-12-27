@@ -1,57 +1,66 @@
 {
- "about": "Logos of NBA franchise names that are no longer used, for the Studio's Top 10 and other graphics. Seasons are the seasons the team played under that name (NBA/BAA). Files are the originals as served, nothing redrawn: Wikimedia Commons public-domain files and, by Jorge's decision of Dec 15 2026, English Wikipedia's non-free logo files (source 'wikipedia-nonfree') and logos from the NBA's own team files such as media guides (source 'nba-official'); delete an entry and its file to pull it out. Teams in 'missing' have no logo file in any of those places (or were excluded).",
- "updated": "2026-12-15",
+ "about": "Logos of NBA franchise names that are no longer used, for the Studio's Top 10 and other graphics. Seasons are the seasons the team played under that name (NBA/BAA). Files are the originals as served, nothing redrawn: Wikimedia Commons public-domain files and, by Jorge's decision of Dec 15 2026, English Wikipedia's non-free logo files (source 'wikipedia-nonfree') and logos from the NBA's own team files such as media guides (source 'nba-official'); delete an entry, its file and its web copy to pull it out. 'web' is the file for web pages: a small WebP copy (fits in 256x256, whole logo, plain white background removed where that came out clean), or the SVG itself when the logo is an SVG. Teams in 'missing' have no logo file in any of those places (or were excluded).",
+ "updated": "2026-12-27",
  "logos": [
   {
    "file": "washington-bullets.svg",
+   "web": "washington-bullets.svg",
    "team": "Washington Bullets",
    "seasons": "1974-75 to 1996-97",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "seattle-supersonics.svg",
+   "web": "seattle-supersonics.svg",
    "team": "Seattle SuperSonics",
    "seasons": "1967-68 to 2007-08",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "vancouver-grizzlies.svg",
+   "web": "vancouver-grizzlies.svg",
    "team": "Vancouver Grizzlies",
    "seasons": "1995-96 to 2000-01",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "san-diego-clippers.svg",
+   "web": "san-diego-clippers.svg",
    "team": "San Diego Clippers",
    "seasons": "1978-79 to 1983-84",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "new-orleans-hornets.svg",
+   "web": "new-orleans-hornets.svg",
    "team": "New Orleans Hornets",
    "seasons": "2002-03 to 2012-13 (with 2005-06 and 2006-07 as New Orleans/Oklahoma City)",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "new-jersey-nets.svg",
+   "web": "new-jersey-nets.svg",
    "team": "New Jersey Nets",
    "seasons": "1977-78 to 2011-12",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "charlotte-bobcats.svg",
+   "web": "charlotte-bobcats.svg",
    "team": "Charlotte Bobcats",
    "seasons": "2004-05 to 2013-14",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "charlotte-hornets-original.svg",
+   "web": "charlotte-hornets-original.svg",
    "team": "Charlotte Hornets (original)",
    "seasons": "1988-89 to 2001-02",
    "source": "existing file, added before this index (source not recorded at the time)"
   },
   {
    "file": "rochester-royals.png",
+   "web": "web/rochester-royals.webp",
    "team": "Rochester Royals",
    "seasons": "1948-49 to 1956-57",
    "source": "Wikimedia Commons",
@@ -62,6 +71,7 @@
   },
   {
    "file": "buffalo-braves.svg",
+   "web": "buffalo-braves.svg",
    "team": "Buffalo Braves",
    "seasons": "1970-71 to 1977-78",
    "source": "Wikimedia Commons",
@@ -72,6 +82,7 @@
   },
   {
    "file": "new-orleans-jazz.png",
+   "web": "web/new-orleans-jazz.webp",
    "team": "New Orleans Jazz",
    "seasons": "1974-75 to 1978-79",
    "source": "Wikimedia Commons",
@@ -82,6 +93,7 @@
   },
   {
    "file": "indianapolis-olympians.png",
+   "web": "web/indianapolis-olympians.webp",
    "team": "Indianapolis Olympians",
    "seasons": "1949-50 to 1952-53",
    "source": "Wikimedia Commons",
@@ -92,6 +104,7 @@
   },
   {
    "file": "minneapolis-lakers.gif",
+   "web": "web/minneapolis-lakers.webp",
    "team": "Minneapolis Lakers",
    "seasons": "1948-49 to 1959-60",
    "source": "Wikimedia Commons",
@@ -103,164 +116,179 @@
   },
   {
    "file": "cincinnati-royals.svg",
+   "web": "cincinnati-royals.svg",
    "team": "Cincinnati Royals",
    "seasons": "1957-58 to 1971-72",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:Cincinnati_Royals_logo.svg",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Cincinnati_Royals_logo.svg",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Wikipedia's only Cincinnati Royals logo (from the 2022-23 Sacramento Kings media guide); taken to cover the whole Cincinnati era."
   },
   {
    "file": "new-orleans-oklahoma-city-hornets.gif",
+   "web": "web/new-orleans-oklahoma-city-hornets.webp",
    "team": "New Orleans/Oklahoma City Hornets",
    "seasons": "2005-06 to 2006-07",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:NOKC_Hornets_logo.gif",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/2/2f/NOKC_Hornets_logo.gif",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15"
   },
   {
    "file": "baltimore-bullets-1947.gif",
+   "web": "web/baltimore-bullets-1947.webp",
    "team": "Baltimore Bullets (1947-55, defunct; not the Wizards' Baltimore Bullets)",
    "seasons": "1947-48 to 1954-55",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:The_logo_of_the_original_Baltimore_Bullets_from_the_postwar_era.gif",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/9/9a/The_logo_of_the_original_Baltimore_Bullets_from_the_postwar_era.gif",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Opaque white background."
   },
   {
    "file": "washington-capitols.svg",
+   "web": "washington-capitols.svg",
    "team": "Washington Capitols",
    "seasons": "1946-47 to 1950-51",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:Washington_Capitols_logo.svg",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/0/06/Washington_Capitols_logo.svg",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "The NBA's own 1950-51 season logo file, as uploaded to Wikipedia."
   },
   {
    "file": "chicago-stags.png",
+   "web": "web/chicago-stags.webp",
    "team": "Chicago Stags",
    "seasons": "1946-47 to 1949-50",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:Chicago_Stags_logo.png",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Chicago_Stags_logo.png",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Opaque white background."
   },
   {
    "file": "providence-steamrollers.svg",
+   "web": "providence-steamrollers.svg",
    "team": "Providence Steamrollers",
    "seasons": "1946-47 to 1948-49",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:Providence_Steamrollers_logo.svg",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/4/42/Providence_Steamrollers_logo.svg",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "The NBA's own 1948-49 season logo file, as uploaded to Wikipedia."
   },
   {
    "file": "st-louis-bombers.png",
+   "web": "web/st-louis-bombers.webp",
    "team": "St. Louis Bombers",
    "seasons": "1946-47 to 1949-50",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:The_logo_of_the_St._Louis_Bombers_NBA_team.png",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/9/9e/The_logo_of_the_St._Louis_Bombers_NBA_team.png",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Opaque white background."
   },
   {
    "file": "toronto-huskies.png",
+   "web": "web/toronto-huskies.webp",
    "team": "Toronto Huskies",
    "seasons": "1946-47",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:Torontohuskies.png",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Torontohuskies.png",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15"
   },
   {
    "file": "denver-nuggets-1950.gif",
+   "web": "web/denver-nuggets-1950.webp",
    "team": "Denver Nuggets (1949-50, defunct)",
    "seasons": "1949-50",
    "source": "wikipedia-nonfree",
    "source_url": "https://en.wikipedia.org/wiki/File:The_logo_of_the_original_Denver_Nuggets.gif",
    "original_url": "https://upload.wikimedia.org/wikipedia/en/b/bd/The_logo_of_the_original_Denver_Nuggets.gif",
-   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly for the hidden Studio only (Jorge's decision, Dec 15 2026)",
+   "licence": "non-free (fair use) logo file on English Wikipedia; used knowingly (Jorge's decision, Dec 15 2026); approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Opaque white background."
   },
   {
    "file": "philadelphia-warriors.png",
+   "web": "web/philadelphia-warriors.webp",
    "team": "Philadelphia Warriors",
    "seasons": "1946-47 to 1961-62",
    "source": "nba-official",
    "source_url": "https://www.nba.com/warriors/mediaguide",
    "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612744/2023/12/2324-gsw-media-guide.pdf",
-   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "licence": "NBA team file, used knowingly, the same way HoopsMatic uses NBA.com logos; approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Image embedded on PDF page 217 (printed 216, 'The Philly Years') of the Warriors' 2023-24 media guide, extracted as is (245x73). Black on opaque white."
   },
   {
    "file": "san-francisco-warriors.png",
+   "web": "web/san-francisco-warriors.webp",
    "team": "San Francisco Warriors",
    "seasons": "1962-63 to 1970-71",
    "source": "nba-official",
    "source_url": "https://www.nba.com/warriors/mediaguide",
    "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612744/2023/12/2324-gsw-media-guide.pdf",
-   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "licence": "NBA team file, used knowingly, the same way HoopsMatic uses NBA.com logos; approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Cropped, pixels untouched, from the grey logo-history strip embedded on PDF page 205 (printed 204) of the Warriors' 2023-24 media guide. Only 95x96 and greyscale: the best NBA copy found."
   },
   {
    "file": "syracuse-nationals.png",
+   "web": "web/syracuse-nationals.webp",
    "team": "Syracuse Nationals",
    "seasons": "1949-50 to 1962-63",
    "source": "nba-official",
    "source_url": "https://www.nba.com/sixers/media-guide",
    "original_url": "https://sixer.s3.us-east-1.amazonaws.com/2025-26-Philadelphia-76ers-Media-Guide.pdf",
-   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "licence": "NBA team file, used knowingly, the same way HoopsMatic uses NBA.com logos; approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Image embedded on PDF page 192 (printed 191) of the 76ers' 2025-26 media guide, extracted as is (329x350). The guide is linked from nba.com/sixers/media-guide and hosted on the team's own storage, not cdn.nba.com. Opaque white background."
   },
   {
    "file": "kansas-city-omaha-kings.png",
+   "web": "web/kansas-city-omaha-kings.webp",
    "team": "Kansas City-Omaha Kings",
    "seasons": "1972-73 to 1974-75",
    "source": "nba-official",
    "source_url": "https://www.nba.com/kings/mediaguide",
    "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612758/2026/12/2026-27-Sacramento-Kings-Media-Guide.pdf",
-   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "licence": "NBA team file, used knowingly, the same way HoopsMatic uses NBA.com logos; approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "The guide's own vector logo on page 134 ('The evolution of the Kings' primary logo'), rendered to PNG at 1200 dpi on the page's own white background and cropped, then given a plain white margin (the page's colour) so it still reads on Classic's dark rows; nothing redrawn."
   },
   {
    "file": "kansas-city-kings.png",
+   "web": "web/kansas-city-kings.webp",
    "team": "Kansas City Kings",
    "seasons": "1975-76 to 1984-85",
    "source": "nba-official",
    "source_url": "https://www.nba.com/kings/mediaguide",
    "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612758/2026/12/2026-27-Sacramento-Kings-Media-Guide.pdf",
-   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "licence": "NBA team file, used knowingly, the same way HoopsMatic uses NBA.com logos; approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Same page and method as kansas-city-omaha-kings.png, white margin included."
   },
   {
    "file": "baltimore-bullets-1963.jpg",
+   "web": "web/baltimore-bullets-1963.webp",
    "team": "Baltimore Bullets (1963-73, today's Wizards)",
    "seasons": "1963-64 to 1972-73",
    "source": "nba-official",
    "source_url": "https://www.nba.com/wizards/franchise-history",
    "original_url": "https://cdn.nba.com/teams/uploads/sites/1610612764/2024/09/Baltimore-Bullets.png",
-   "licence": "NBA team file, used knowingly for the hidden Studio only, the same way HoopsMatic uses NBA.com logos",
+   "licence": "NBA team file, used knowingly, the same way HoopsMatic uses NBA.com logos; approved by Jorge for public HoopsMatic pages on Dec 27 2026",
    "added": "2026-12-15",
    "note": "Original file as served (a JPEG despite its .png name on the CDN). Opaque white background."
   }
