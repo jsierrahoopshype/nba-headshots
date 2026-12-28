@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-03-08T23:04:37.237357+00:00",
-  "total_players": 526,
-  "with_headshot": 526,
+  "total_players": 525,
+  "with_headshot": 525,
   "players": [
     {
       "nba_id": 1630173,
@@ -9220,24 +9220,6 @@
       }
     },
     {
-      "nba_id": 1641723,
-      "full_name": "Kobe Bufkin",
-      "first_name": "Kobe",
-      "last_name": "Bufkin",
-      "slug": "kobe-bufkin",
-      "team_id": 1610612762,
-      "team_abbrev": "UTA",
-      "active": true,
-      "seasons_from": "2023",
-      "seasons_to": "2025",
-      "headshot": {
-        "face": true,
-        "original": true,
-        "source": "nba_cdn",
-        "filename": "1641723-kobe-bufkin.png"
-      }
-    },
-    {
       "nba_id": 1641807,
       "full_name": "Norchad Omier",
       "first_name": "Norchad",
@@ -9400,24 +9382,6 @@
       }
     },
     {
-      "nba_id": 1641809,
-      "full_name": "Drew Peterson",
-      "first_name": "Drew",
-      "last_name": "Peterson",
-      "slug": "drew-peterson",
-      "team_id": 1610612741,
-      "team_abbrev": "CHI",
-      "active": true,
-      "seasons_from": "2023",
-      "seasons_to": "2025",
-      "headshot": {
-        "face": true,
-        "original": true,
-        "source": "nba_cdn",
-        "filename": "1641809-drew-peterson.png"
-      }
-    },
-    {
       "nba_id": 1642578,
       "full_name": "John Ukomadu",
       "first_name": "John",
@@ -9469,6 +9433,24 @@
         "original": true,
         "source": "nba_cdn",
         "filename": "1642615-tyreke-key.png"
+      }
+    },
+    {
+      "nba_id": 1642935,
+      "full_name": "Chucky Hepburn",
+      "first_name": "Chucky",
+      "last_name": "Hepburn",
+      "slug": "chucky-hepburn",
+      "team_id": 1610612762,
+      "team_abbrev": "UTA",
+      "active": true,
+      "seasons_from": "2025",
+      "seasons_to": "2025",
+      "headshot": {
+        "face": true,
+        "original": true,
+        "source": "nba_cdn",
+        "filename": "1642935-chucky-hepburn.png"
       }
     }
   ]

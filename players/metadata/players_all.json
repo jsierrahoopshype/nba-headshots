@@ -4223,7 +4223,7 @@
       "slug": "kobe-bufkin",
       "team_id": 1610612762,
       "team_abbrev": "UTA",
-      "active": true,
+      "active": false,
       "seasons_from": "2023",
       "seasons_to": "2025",
       "headshot": {
@@ -12213,9 +12213,9 @@
       "first_name": "Chucky",
       "last_name": "Hepburn",
       "slug": "chucky-hepburn",
-      "team_id": 1610612761,
-      "team_abbrev": "TOR",
-      "active": false,
+      "team_id": 1610612762,
+      "team_abbrev": "UTA",
+      "active": true,
       "seasons_from": "2025",
       "seasons_to": "2025",
       "headshot": {
@@ -22907,7 +22907,7 @@
       "slug": "drew-peterson",
       "team_id": 1610612741,
       "team_abbrev": "CHI",
-      "active": true,
+      "active": false,
       "seasons_from": "2023",
       "seasons_to": "2025",
       "headshot": {
